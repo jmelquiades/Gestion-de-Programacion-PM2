@@ -1,0 +1,211 @@
+timestamp,asset_id,field,old_value
+2025-08-20T14:24:05.883528,100000096,location,Protecci�n Empresarial
+2025-08-20T14:24:05.883536,100000096,org_serial_number,"1A621NKB00ZKB100006
+9"
+2025-08-20T14:24:05.883539,100000096,asset_tag,"1A621NKB00ZKB100006
+9"
+2025-08-20T14:24:05.883541,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T14:24:05.883544,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T14:24:05.883551,100000096,product,"{'part_no': '-', 'product_type': {'id': '100000007'}, 'name': 'TCHRAC-18INV', 'computer_group': None, 'id': '100000036', 'type': {'id': '1'}, 'category': {'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T14:24:05.883557,100000096,udf_fields,"{'udf_sline_100000317': 'Mini Split N�1', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100000311': '60', 'udf_pick_100000312': None, 'udf_date_100004202': None, 'udf_date_100004203': None}"
+2025-08-20T14:32:14.125924,100000096,location,Protecci�n Empresarial
+2025-08-20T14:32:14.126032,100000096,org_serial_number,"1A621NKB00ZKB100006
+9"
+2025-08-20T14:32:14.126042,100000096,asset_tag,"1A621NKB00ZKB100006
+9"
+2025-08-20T14:32:14.126048,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T14:32:14.126059,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T14:32:14.126081,100000096,product,"{'part_no': '-', 'product_type': {'id': '100000007'}, 'name': 'TCHRAC-18INV', 'computer_group': None, 'id': '100000036', 'type': {'id': '1'}, 'category': {'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T14:32:14.126100,100000096,udf_fields,"{'udf_sline_100000317': 'Mini Split N�1', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100000311': '60', 'udf_pick_100000312': None, 'udf_date_100004202': None, 'udf_date_100004203': None}"
+2025-08-20T15:55:59.192382,100000096,location,Protecci�n Empresarial
+2025-08-20T15:55:59.192393,100000096,org_serial_number,"1A621NKB00ZKB100006
+9"
+2025-08-20T15:55:59.192396,100000096,asset_tag,"1A621NKB00ZKB100006
+9"
+2025-08-20T15:55:59.192398,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T15:55:59.192401,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T15:55:59.192408,100000096,product,"{'part_no': '-', 'product_type': {'id': '100000007'}, 'name': 'TCHRAC-18INV', 'computer_group': None, 'id': '100000036', 'type': {'id': '1'}, 'category': {'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T15:55:59.192414,100000096,udf_fields,"{'udf_sline_100000317': 'Mini Split N�1', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100000311': '60', 'udf_pick_100000312': None, 'udf_date_100004202': None, 'udf_date_100004203': None}"
+2025-08-20T16:26:19.834426,100000096,location,Ubiacion API
+2025-08-20T16:26:19.834445,100000096,org_serial_number,ORG1
+2025-08-20T16:26:19.834452,100000096,asset_tag,ASSET2
+2025-08-20T16:26:19.834457,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T16:26:19.834467,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T16:26:19.834487,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T16:26:19.834517,100000096,contract,
+2025-08-20T16:26:19.834522,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T16:34:29.285589,100000096,location,Ubiacion API
+2025-08-20T16:34:29.285675,100000096,org_serial_number,ORG1
+2025-08-20T16:34:29.285691,100000096,asset_tag,ASSET2
+2025-08-20T16:34:29.285702,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T16:34:29.285725,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T16:34:29.285764,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T16:34:29.285852,100000096,contract,
+2025-08-20T16:34:29.285863,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T16:55:24.720790,100000096,location,Ubiacion API
+2025-08-20T16:55:24.720797,100000096,org_serial_number,ORG1
+2025-08-20T16:55:24.720800,100000096,asset_tag,ASSET2
+2025-08-20T16:55:24.720801,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T16:55:24.720805,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T16:55:24.720815,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T16:55:24.720827,100000096,contract,
+2025-08-20T16:55:24.720828,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T17:02:58.643690,100000096,location,Ubiacion API
+2025-08-20T17:02:58.643698,100000096,org_serial_number,ORG1
+2025-08-20T17:02:58.643700,100000096,asset_tag,ASSET2
+2025-08-20T17:02:58.643702,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T17:02:58.643705,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T17:02:58.643713,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T17:02:58.643724,100000096,contract,
+2025-08-20T17:02:58.643726,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T17:14:18.039192,100000096,location,Ubiacion API
+2025-08-20T17:14:18.039262,100000096,org_serial_number,ORG1
+2025-08-20T17:14:18.039270,100000096,asset_tag,ASSET2
+2025-08-20T17:14:18.039276,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T17:14:18.039287,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T17:14:18.039310,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T17:14:18.039348,100000096,contract,
+2025-08-20T17:14:18.039353,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T17:48:22.359796,100000096,location,Ubiacion API
+2025-08-20T17:48:22.359804,100000096,org_serial_number,ORG1
+2025-08-20T17:48:22.359807,100000096,asset_tag,ASSET2
+2025-08-20T17:48:22.359808,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T17:48:22.359812,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T17:48:22.359819,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T17:48:22.359830,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T17:51:22.588989,100000096,location,Locacion CRITERIA
+2025-08-20T17:51:22.588997,100000096,org_serial_number,Serial1
+2025-08-20T17:51:22.588999,100000096,asset_tag,Asset criteria
+2025-08-20T17:51:22.589001,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T17:51:22.589008,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T17:51:22.589016,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T17:51:22.589027,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba criteria', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T17:53:03.973337,100000096,location,Locacion CRITERIA
+2025-08-20T17:53:03.973372,100000096,org_serial_number,Serial1
+2025-08-20T17:53:03.973378,100000096,asset_tag,Asset criteria
+2025-08-20T17:53:03.973383,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T17:53:03.973390,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T17:53:03.973405,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T17:53:03.973428,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba criteria', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T18:14:30.174991,100000096,location,Locacion CRITERIA
+2025-08-20T18:14:30.175056,100000096,org_serial_number,Serial1
+2025-08-20T18:14:30.175064,100000096,asset_tag,Asset criteria
+2025-08-20T18:14:30.175071,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T18:14:30.175081,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T18:14:30.175102,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T18:14:30.175151,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba criteria', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T18:38:24.644679,100000096,location,Locacion CRITERIA
+2025-08-20T18:38:24.644689,100000096,org_serial_number,Serial1
+2025-08-20T18:38:24.644691,100000096,asset_tag,Asset criteria eeee
+2025-08-20T18:38:24.644693,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T18:38:24.644697,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T18:38:24.644704,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T18:38:24.644717,100000096,udf_fields,"{'udf_sline_100000317': 'Descripción de Prueba criteria222', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '23/08/2025 08:00 AM', 'value': '1755954000000'}, 'udf_date_100004203': {'display_value': '20/08/2025 08:00 AM', 'value': '1755694800000'}}"
+2025-08-20T18:42:18.270196,100000096,location,TEST
+2025-08-20T18:42:18.270203,100000096,org_serial_number,TEST
+2025-08-20T18:42:18.270206,100000096,asset_tag,TEST
+2025-08-20T18:42:18.270207,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T18:42:18.270211,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T18:42:18.270218,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T18:42:18.270229,100000096,udf_fields,"{'udf_sline_100000317': 'TEST', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '23/08/2025 08:00 AM', 'value': '1755954000000'}, 'udf_date_100004203': {'display_value': '20/08/2025 08:00 AM', 'value': '1755694800000'}}"
+2025-08-20T18:46:07.891821,100000096,location,TEST
+2025-08-20T18:46:07.891898,100000096,org_serial_number,TEST
+2025-08-20T18:46:07.891906,100000096,asset_tag,TEST
+2025-08-20T18:46:07.891912,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T18:46:07.891926,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T18:46:07.891951,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T18:46:07.892004,100000096,udf_fields,"{'udf_sline_100000317': 'TEST', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '23/08/2025 08:00 AM', 'value': '1755954000000'}, 'udf_date_100004203': {'display_value': '20/08/2025 08:00 AM', 'value': '1755694800000'}}"
+2025-08-20T19:05:11.069017,100000096,location,TEST
+2025-08-20T19:05:11.069216,100000096,org_serial_number,TEST
+2025-08-20T19:05:11.069231,100000096,asset_tag,TEST
+2025-08-20T19:05:11.069244,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T19:05:11.069268,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T19:05:11.069308,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T19:05:11.069375,100000096,udf_fields,"{'udf_sline_100000317': 'TEST', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '23/08/2025 08:00 AM', 'value': '1755954000000'}, 'udf_date_100004203': {'display_value': '20/08/2025 08:00 AM', 'value': '1755694800000'}}"
+2025-08-20T19:14:22.869952,100000096,location,CRITERIA
+2025-08-20T19:14:22.870024,100000096,org_serial_number,CRITERIA
+2025-08-20T19:14:22.870032,100000096,asset_tag,CRITERIA
+2025-08-20T19:14:22.870038,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T19:14:22.870050,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T19:14:22.870069,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T19:14:22.870105,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIA', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '25/08/2025 08:00 AM', 'value': '1756126800000'}, 'udf_date_100004203': {'display_value': '30/08/2025 08:00 AM', 'value': '1756558800000'}}"
+2025-08-20T19:22:06.207476,100000096,location,CRITERIA100
+2025-08-20T19:22:06.207547,100000096,org_serial_number,CRITERIA100
+2025-08-20T19:22:06.207554,100000096,asset_tag,CRITERIA100
+2025-08-20T19:22:06.207559,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T19:22:06.207570,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T19:22:06.207591,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T19:22:06.207618,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIA100', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '15/08/2025 08:00 AM', 'value': '1755262800000'}, 'udf_date_100004203': {'display_value': '10/08/2025 08:00 AM', 'value': '1754830800000'}}"
+2025-08-20T22:40:59.566464,100000096,location,CRITERIA200
+2025-08-20T22:40:59.566545,100000096,org_serial_number,CRITERIA200
+2025-08-20T22:40:59.566553,100000096,asset_tag,CRITERIA200
+2025-08-20T22:40:59.566559,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T22:40:59.566576,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T22:40:59.566598,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T22:40:59.566638,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIA200', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '15/08/2025 08:00 AM', 'value': '1755262800000'}, 'udf_date_100004203': {'display_value': '10/08/2025 08:00 AM', 'value': '1754830800000'}}"
+2025-08-20T22:52:29.336982,100000096,location,CRITERIA200
+2025-08-20T22:52:29.337194,100000096,org_serial_number,CRITERIA200
+2025-08-20T22:52:29.337210,100000096,asset_tag,CRITERIA200
+2025-08-20T22:52:29.337221,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T22:52:29.337243,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T22:52:29.337289,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T22:52:29.337351,100000096,space,
+2025-08-20T22:52:29.337360,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIA200', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '15/08/2025 08:00 AM', 'value': '1755262800000'}, 'udf_date_100004203': {'display_value': '10/08/2025 08:00 AM', 'value': '1754830800000'}}"
+2025-08-20T22:52:58.489445,100000096,location,CRITERIA200
+2025-08-20T22:52:58.489563,100000096,org_serial_number,CRITERIA200
+2025-08-20T22:52:58.489579,100000096,asset_tag,CRITERIA200
+2025-08-20T22:52:58.489591,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T22:52:58.489610,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T22:52:58.489654,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T22:52:58.489719,100000096,space,
+2025-08-20T22:52:58.489728,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIA200', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '15/08/2025 08:00 AM', 'value': '1755262800000'}, 'udf_date_100004203': {'display_value': '10/08/2025 08:00 AM', 'value': '1754830800000'}}"
+2025-08-20T22:56:47.944553,100000096,location,CRITERIA200
+2025-08-20T22:56:47.944611,100000096,org_serial_number,CRITERIA200
+2025-08-20T22:56:47.944620,100000096,asset_tag,CRITERIA200
+2025-08-20T22:56:47.944627,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T22:56:47.944651,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T22:56:47.944685,100000096,space,
+2025-08-20T22:56:47.944690,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIA200', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '15/08/2025 08:00 AM', 'value': '1755262800000'}, 'udf_date_100004203': {'display_value': '10/08/2025 08:00 AM', 'value': '1754830800000'}}"
+2025-08-20T23:01:22.372100,100000096,location,CRITERIA500
+2025-08-20T23:01:22.372156,100000096,org_serial_number,CRITERIA500
+2025-08-20T23:01:22.372162,100000096,asset_tag,CRITERIA500
+2025-08-20T23:01:22.372167,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T23:01:22.372190,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T23:01:22.372219,100000096,space,"{'template': {'id': '100000007'}, 'name': 'CAMARAS FRIGORIFICAS', 'id': '100000740', 'type': {'id': '100000075'}, 'total_capacity': '0', 'status': {'id': '100000001'}}"
+2025-08-20T23:01:22.372232,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIA500', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': None, 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '02/08/2025 08:00 AM', 'value': '1754139600000'}, 'udf_date_100004203': {'display_value': '01/08/2025 08:00 AM', 'value': '1754053200000'}}"
+2025-08-20T23:29:53.852752,100000096,name,CHN - 00737
+2025-08-20T23:29:53.853014,100000096,location,CRITERIATEST
+2025-08-20T23:29:53.853029,100000096,org_serial_number,CRITERIATEST
+2025-08-20T23:29:53.853042,100000096,asset_tag,CRITERIATEST
+2025-08-20T23:29:53.853053,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T23:29:53.853075,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T23:29:53.853116,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T23:29:53.853181,100000096,space,
+2025-08-20T23:29:53.853193,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIATEST', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': '-', 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '20/08/2025 08:00 AM', 'value': '1755694800000'}, 'udf_date_100004203': {'display_value': '10/08/2025 08:00 AM', 'value': '1754830800000'}}"
+2025-08-20T23:35:14.038206,100000096,name,CHN - 00737
+2025-08-20T23:35:14.038268,100000096,location,CRITERIATEST
+2025-08-20T23:35:14.038277,100000096,org_serial_number,CRITERIATEST
+2025-08-20T23:35:14.038283,100000096,asset_tag,CRITERIATEST
+2025-08-20T23:35:14.038289,100000096,site,"{'name': 'Sede Yauli', 'id': '738'}"
+2025-08-20T23:35:14.038300,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T23:35:14.038320,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T23:35:14.038357,100000096,space,
+2025-08-20T23:35:14.038362,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIATEST', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': None, 'udf_pick_100004204': '-', 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '20/08/2025 08:00 AM', 'value': '1755694800000'}, 'udf_date_100004203': {'display_value': '10/08/2025 08:00 AM', 'value': '1754830800000'}}"
+2025-08-20T23:37:42.629227,100000096,name,CHN - 00737
+2025-08-20T23:37:42.629317,100000096,location,CRITERIA500
+2025-08-20T23:37:42.629325,100000096,org_serial_number,CRITERIA500
+2025-08-20T23:37:42.629331,100000096,asset_tag,CRITERIA500
+2025-08-20T23:37:42.629337,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T23:37:42.629346,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T23:37:42.629368,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T23:37:42.629408,100000096,space,"{'template': {'id': '100000007'}, 'name': 'CAMARA DE CONTACTO', 'id': '100000801', 'type': {'id': '100000075'}, 'total_capacity': '0', 'status': {'id': '100000001'}}"
+2025-08-20T23:37:42.629423,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIA500', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': '', 'udf_pick_100004204': '-', 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '02/08/2025 12:00 AM', 'value': '1754110800000'}, 'udf_date_100004203': {'display_value': '01/08/2025 12:00 AM', 'value': '1754024400000'}}"
+2025-08-20T23:39:24.530054,100000096,name,CHN - 00737
+2025-08-20T23:39:24.530104,100000096,location,CRITERIA500
+2025-08-20T23:39:24.530112,100000096,org_serial_number,CRITERIA500
+2025-08-20T23:39:24.530118,100000096,asset_tag,CRITERIA500
+2025-08-20T23:39:24.530124,100000096,site,"{'name': 'Sede Tunshuruco', 'id': '737'}"
+2025-08-20T23:39:24.530134,100000096,product_type,"{'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'name': 'Asset', 'id': '1'}, 'icon_name': {'content-url': '/api/v3/assets/100000096/product_type/100000007/images/100000007', 'id': '100000007'}}"
+2025-08-20T23:39:24.530153,100000096,product,"{'part_no': '-', 'product_type': {'internal_name': 'Air conditioners', 'name': 'Aire Acondicionado', 'id': '100000007', 'type': {'id': '1'}, 'icon_name': {'content-url': '/api/v3/products/100000366/product_type/100000007/images/100000007', 'id': '100000007'}}, 'name': 'SJ242CD S51', 'computer_group': None, 'id': '100000366', 'type': {'name': 'Asset', 'id': '1'}, 'category': {'name': 'Non-IT', 'id': '100000001'}, 'manufacturer': '-'}"
+2025-08-20T23:39:24.530184,100000096,space,"{'template': {'id': '100000007'}, 'name': 'CAMARA DE CONTACTO', 'id': '100000801', 'type': {'id': '100000075'}, 'total_capacity': '0', 'status': {'id': '100000001'}}"
+2025-08-20T23:39:24.530200,100000096,udf_fields,"{'udf_sline_100000317': 'CRITERIA500', 'udf_pick_100000313': 'Bueno', 'udf_sline_100000316': 'No Aplica', 'udf_sline_100000315': 'No Aplica', 'udf_sline_100000902': '', 'udf_pick_100004204': '-', 'udf_pick_100000311': '120', 'udf_pick_100000312': '60', 'udf_date_100004202': {'display_value': '02/08/2025 12:00 AM', 'value': '1754110800000'}, 'udf_date_100004203': {'display_value': '01/08/2025 12:00 AM', 'value': '1754024400000'}}"

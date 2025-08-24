@@ -1,0 +1,4 @@
+timestamp,row_index,asset_id,status,message
+2025-08-20T23:37:44.345745,0,100000096,OK,space cleared | site updated | space updated | rest updated | VERIFY DIFFS: udf_fields.udf_date_100004203.display_value: '2025-08-10 08:00:00' != '10/08/2025 08:00 AM'; udf_fields.udf_date_100004202.display_value: '2025-08-20 08:00:00' != '20/08/2025 08:00 AM'
+2025-08-20T23:39:14.568090,0,100000096,OK,"[dry-run] update_asset(id=100000096, fields=['name', 'location', 'org_serial_number', 'asset_tag', 'site', 'product_type', 'product', 'space', 'udf_fields'])"
+2025-08-20T23:39:26.106520,0,100000096,OK,space cleared | site updated | space updated | rest updated | VERIFY DIFFS: udf_fields.udf_date_100004203.display_value: '2025-08-10 08:00:00' != '10/08/2025 08:00 AM'; udf_fields.udf_date_100004202.display_value: '2025-08-20 08:00:00' != '20/08/2025 08:00 AM'
