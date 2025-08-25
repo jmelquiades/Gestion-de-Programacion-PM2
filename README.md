@@ -1023,3 +1023,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+- `PM2/generate_payloads.py` (DEPRECATED): el export ya genera `payload_ok/err`.

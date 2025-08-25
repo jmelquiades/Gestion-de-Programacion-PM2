@@ -1,2 +1,5 @@
-timestamp,run_id,process,status,rows_total,rows_ok,rows_error,duration_sec,message
-2025-08-24T11:44:49.568828,export_assets_20250824_114412,export_assets,OK,200,200,0,37.47,Exportados 200 activos con 0 errores → pm2_assets_export.csv
+timestamp,duration_s,assets_total,pages_est,limit,workers,timeout,retries,rps,payload_ok,payload_err
+20250824_183642,0.20,0,0,200,16,45,3,10.0,0,0
+20250824_185112,298.98,14746,74,200,24,30,2,18.0,95,14651
+20250824_190448,141.99,7995,40,200,24,30,2,18.0,2,7993
+20250824_190917,147.64,7995,40,200,24,30,2,18.0,6,7989
